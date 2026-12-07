@@ -1,0 +1,19 @@
+{
+  "name": "Lughati MTs — Petualangan Bahasa Arab",
+  "short_name": "Lughati MTs",
+  "description": "Belajar mufradat dan hiwar melalui game petualangan edukatif.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#172b4d",
+  "lang": "id",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
